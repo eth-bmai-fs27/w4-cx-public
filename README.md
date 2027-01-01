@@ -4,3 +4,8 @@ Coding exercises of weekend 4 of the ETH Zurich CAS "Building ML/AI Applications
 2 and 3 April 2027, "Riemannian Geometry and Its Applications in AI".
 
 The notebooks open in Google Colab from the course website: https://eth-bmai-fs27.github.io/BMAI-PAGE/#/weekend/we4
+
+| Folder | Exercise |
+|---|---|
+| `pufferfish-autoencoder/` | Squeeze a picture of a pufferfish into three numbers and back: an autoencoder with three gaps. Beside it a worked example, a small network that learns ice cream sales |
+| `pufferfish-vae/` | The same fish as a variational autoencoder, complete, for after the exercise |
